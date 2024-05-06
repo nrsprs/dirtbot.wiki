@@ -12,6 +12,6 @@ External imported libraries are:
 
 To download the source code, run:
 
-'git clone https://github.com/nrsprs/dirtbot.git' 
+`git clone https://github.com/nrsprs/dirtbot.git` 
 
 Install the platform IO extension in the Visual Studio Code and open the project directory. This should automatically open and load the `platform.ini` file to initialize the environment. If the environment does not initialize, open and save the `platform.ini` file. 
