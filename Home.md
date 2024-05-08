@@ -5,7 +5,8 @@
 **DirtBot** is written for a MEGA ADK 2650 board using the atmelavr AVR system for the 565 Engineering Capstone Engineering Class of 2024 at RIT. 
 
 Software Breakdown: 
-The system is compiled using PlatformIO and clang gcc. The main routine is saved to src/main.cpp
+The system is compiled using PlatformIO and clang gcc. The main routine is saved to src/main.cpp and will be compiled and flashed to the MEGA when the project is built and uploaded. 
+
 External imported libraries are: 
 
 `LiquidCrystal, MotorDriver, Wire, Stepper, AccelStepper, elapsedMillis, EnableInterrupt, QuadratureEncoder, InputDebounce, Dictionary, Encoder, Vector, EncoderSteps`
